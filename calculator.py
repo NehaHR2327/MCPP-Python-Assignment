@@ -33,4 +33,4 @@ while True:
         break 
     else:
         print("You entered a invalid choice")       
-    # This program performs basic arithmetic operations using functions.
+# This program performs basic arithmetic operations such as addition, subtraction, multiplication and division.
