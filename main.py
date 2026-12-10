@@ -7,7 +7,7 @@ while True:
     print("4.Exit")
     choice=input("Enter your choice:")
     if choice=="4":
-        print("Prpgram ended.")
+        print("Program ended.")
         break
     elif choice=="1":
         num=int(input("Enter a number:"))
@@ -23,3 +23,5 @@ while True:
         print("Reversed number=",mymath.reverse_number(num))
     else:
         print("Invalid choice.Try again.")
+# This is the main program that executes and manages the different functions.
+
