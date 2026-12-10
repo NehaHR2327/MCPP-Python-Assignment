@@ -18,5 +18,5 @@ def reverse_number(n):
         digit=n%10
         rev=rev*10 + digit
         n=n//10
-    return rev        
-
+    return rev
+ # This module contains mathematical operations using user-defined functions.
